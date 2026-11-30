@@ -1,0 +1,142 @@
+{
+  "results": [
+    {
+      "name": {
+        "title": "Mr",
+        "first": "Douglas",
+        "last": "Cruz"
+      },
+      "location": {
+        "street": {
+          "number": 3167,
+          "name": "W 6th St"
+        },
+        "city": "San Jose",
+        "state": "Colorado",
+        "country": "United States",
+        "postcode": 20672,
+        "coordinates": {
+          "latitude": "87.3217",
+          "longitude": "-113.9607"
+        },
+        "timezone": {
+          "offset": "+10:00",
+          "description": "Eastern Australia, Guam, Vladivostok"
+        }
+      },
+      "email": "douglas.cruz@example.com",
+      "login": {
+        "uuid": "42f5dc11-3943-49d6-8f79-581949b5c22f"
+      },
+      "dob": {
+        "date": "1974-12-25T11:12:23.781Z",
+        "age": 51
+      },
+      "phone": "(466) 471-1955",
+      "id": {
+        "name": "SSN",
+        "value": "240-62-2170"
+      },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/men/58.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/men/58.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/men/58.jpg"
+      },
+      "nat": "US"
+    },
+    {
+      "name": {
+        "title": "Mrs",
+        "first": "Ibralina",
+        "last": "da Mata"
+      },
+      "location": {
+        "street": {
+          "number": 7189,
+          "name": "Avenida da Democracia"
+        },
+        "city": "Feira de Santana",
+        "state": "Espírito Santo",
+        "country": "Brazil",
+        "postcode": 79391,
+        "coordinates": {
+          "latitude": "14.1479",
+          "longitude": "8.9977"
+        },
+        "timezone": {
+          "offset": "-4:00",
+          "description": "Atlantic Time (Canada), Caracas, La Paz"
+        }
+      },
+      "email": "ibralina.damata@example.com",
+      "login": {
+        "uuid": "75d327c3-a837-41a4-b2b1-1b6474b044c4"
+      },
+      "dob": {
+        "date": "1959-10-22T15:53:10.604Z",
+        "age": 67
+      },
+      "phone": "(87) 9348-2125",
+      "id": {
+        "name": "CPF",
+        "value": "863.654.383-45"
+      },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/45.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/women/45.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/45.jpg"
+      },
+      "nat": "BR"
+    },
+    {
+      "name": {
+        "title": "Mr",
+        "first": "ایلیا",
+        "last": "قاسمی"
+      },
+      "location": {
+        "street": {
+          "number": 7659,
+          "name": "جمهوری"
+        },
+        "city": "زاهدان",
+        "state": "لرستان",
+        "country": "Iran",
+        "postcode": 63919,
+        "coordinates": {
+          "latitude": "17.1488",
+          "longitude": "47.2832"
+        },
+        "timezone": {
+          "offset": "+2:00",
+          "description": "Kaliningrad, South Africa"
+        }
+      },
+      "email": "yly.qsmy@example.com",
+      "login": {
+        "uuid": "7129ceb5-0447-4dce-97e3-138f9afa9247"
+      },
+      "dob": {
+        "date": "1985-01-09T14:24:36.370Z",
+        "age": 41
+      },
+      "phone": "022-37669708",
+      "id": {
+        "name": "",
+        "value": null
+      },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/men/23.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/men/23.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/men/23.jpg"
+      },
+      "nat": "IR"
+    }
+  ],
+  "info": {
+    "seed": "lab12",
+    "results": 3,
+    "page": 1,
+    "version": "1.4"
+  }
+}
