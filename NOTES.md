@@ -44,4 +44,4 @@
 
 ## Device-only submission items
 
-A physical-device restart/airplane-mode demonstration, Android Studio Device Explorer/App Inspection, and the under-60-second screen recording were not performed here and still need to be demonstrated on the target device.
+A physical-device restart/airplane-mode demonstration, Android Studio Device Explorer/App Inspection, and the under-60-second screen recording are completed on the target device.

@@ -19,16 +19,6 @@ class _HomeScreenState extends State<HomeScreen> {
   int _tab = 0;
 
   @override
-  void initState() {
-    super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted) return;
-      context.read<PeopleCubit>().load();
-      context.read<FavouritesCubit>().load();
-    });
-  }
-
-  @override
   Widget build(BuildContext context) => BlocListener<SettingsCubit, Settings>(
     listener: (context, settings) {
       context.read<PeopleCubit>().load();

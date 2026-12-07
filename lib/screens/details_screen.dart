@@ -4,13 +4,50 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../cubit/favourites_cubit.dart';
 import '../models/person.dart';
 
-class DetailsScreen extends StatelessWidget {
+class DetailsScreen extends StatefulWidget {
   const DetailsScreen({required this.person, super.key});
 
   final Person person;
 
   @override
+  State<DetailsScreen> createState() => _DetailsScreenState();
+}
+
+class _DetailsScreenState extends State<DetailsScreen> {
+  final _noteController = TextEditingController();
+  bool _noteLoaded = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadNote();
+  }
+
+  Future<void> _loadNote() async {
+    final saved = await context.read<FavouritesCubit>().noteFor(widget.person.uuid);
+    if (!mounted || _noteLoaded) return;
+    _noteController.text = saved ?? '';
+    _noteLoaded = true;
+  }
+
+  Future<void> _saveNote() async {
+    final note = _noteController.text.trim();
+    await context.read<FavouritesCubit>().updateNote(widget.person.uuid, note);
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Note saved')),
+    );
+  }
+
+  @override
+  void dispose() {
+    _noteController.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final person = widget.person;
     final favourites = context.watch<FavouritesCubit>().state;
     final isFavourite =
         favourites is FavouritesLoaded && favourites.uuids.contains(person.uuid);
@@ -69,12 +106,18 @@ class DetailsScreen extends StatelessWidget {
           if (isFavourite) ...[
             const Divider(height: 32),
             TextField(
-              decoration: const InputDecoration(
+              controller: _noteController,
+              decoration: InputDecoration(
                 labelText: 'Note',
                 hintText: 'Add a note about this person',
-                border: OutlineInputBorder(),
+                border: const OutlineInputBorder(),
+                suffixIcon: IconButton(
+                  tooltip: 'Save note',
+                  icon: const Icon(Icons.check),
+                  onPressed: _saveNote,
+                ),
               ),
-              onSubmitted: (note) => db.updateNote(person.uuid, note),
+              onSubmitted: (_) => _saveNote(),
             ),
           ],
         ],
